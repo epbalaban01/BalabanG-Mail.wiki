@@ -7,5 +7,5 @@
 7. E-posta konusunu yazın.
 8. E-posta göndermek için gönder'e tıklayın.
 9. Tüm girişleri temizlemek için temizle'ye tıklayın.
-NB:
+### Bilgi
 > - Kelime biçimlendirme araçları düzgün çalışmıyor. Lütfen güncellemeyi bekleyin.
