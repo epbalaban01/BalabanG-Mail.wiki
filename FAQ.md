@@ -17,3 +17,4 @@
 * Evet, yazılımı kopyalamanıza ve dağıtmanıza izin verilir.
 9. Yazılımı değiştirebilir miyim?
 * Hayır, yazılımı izinsiz değiştiremezsiniz.
+
