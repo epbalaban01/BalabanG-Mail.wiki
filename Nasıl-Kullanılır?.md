@@ -8,4 +8,4 @@
 8. E-posta göndermek için gönder'e tıklayın.
 9. Tüm girişleri temizlemek için temizle'ye tıklayın.
 ### Bilgi
-> - Kelime biçimlendirme araçları düzgün çalışmıyor. Lütfen güncellemeyi bekleyin.
+> Kelime biçimlendirme araçları düzgün çalışmıyor. Lütfen güncellemeyi bekleyin.
